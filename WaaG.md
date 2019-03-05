@@ -1,12 +1,12 @@
 # Enabling 
 ## Status
 ### March 5, 2019
-code:
+#### code:
 
  * hypervisor: https://github.com/xinyunliu/acrn-hypervisor/tree/waag-0305-xyl
  * kernel: https://github.com/xinyunliu/acrn-kernel/tree/waag-0305-xyl
 
-launch script:
+#### launch script:
 * for vga
 
 ```bash
@@ -35,7 +35,7 @@ mount /dev/sda1 /mnt/sda1
 }
 ```
 
-Issues:
+#### Issues:
 
   * hpet cause acrn-dm crash. (46422692481aab1db24ccac2daead95ebcf26130)
 
