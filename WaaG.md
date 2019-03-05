@@ -37,7 +37,7 @@ mount /dev/sda1 /mnt/sda1
 
 #### Issues:
 
-  * hpet cause acrn-dm crash. (46422692481aab1db24ccac2daead95ebcf26130)
+  * hpet cause acrn-dm crash. [Work around it in 0306 branch through disable hpet](https://github.com/xinyunliu/acrn-hypervisor/commit/6cc87175d414e8c2e286c793f63541986cb7de57)
 
 ```
 acrn-dm-igx-waag: hw/platform/hpet.c:334: vhpet_timer_handler: Assertion `ts_is_zero(&vhpet->timer[n].expts).
