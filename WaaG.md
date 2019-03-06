@@ -3,7 +3,7 @@
 ### March 5, 2019
 #### code:
 
- * hypervisor: https://github.com/xinyunliu/acrn-hypervisor/tree/waag-0305-xyl
+ * hypervisor: https://github.com/xinyunliu/acrn-hypervisor/tree/waag-0306-xyl
  * kernel: https://github.com/xinyunliu/acrn-kernel/tree/waag-0305-xyl
 
 #### launch script:
