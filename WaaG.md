@@ -1,5 +1,20 @@
 # Enabling 
 ## Status
+### March 20, 2019
+#### code
+ * hypervisor: https://github.com/xinyunliu/acrn-hypervisor/tree/waag-0307-xyl
+ * kernel: https://github.com/xinyunliu/acrn-kernel/tree/waag-0320-xyl
+#### patch
+ * vhm: simplify bdf_match check  … 0c4584b
+ * vhm: trap pci extended cfg mmio access  … 9a9772f
+ * drm/i915/gvt: enable virt opregion emulation for AcrnGT  … 9d40dfc
+ * drm/i915/gvt: change printk to printk_ratelimit  … 57ba996
+ * drm/i915/gvt: enable cursor emulation  … 092cacd
+
+#### Issues:
+ * without local display, WaaG has no prominent issue through vncviewer
+ * with local display, WaaG can work with keyboard, but has issue with mouse(Cursor issue, WIP)
+
 ### March 5, 2019
 #### code:
 
